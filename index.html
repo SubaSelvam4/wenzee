@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wenzee — Creative Agency</title>
+  <link rel="shortcut icon" href="we-03.png" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <img src="we-03.png" class="nav-logo" alt="Wenzee Logo">
+      <span>Wenzee</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html#home">Home</a></li>
+      <li><a href="index.html#about">About Us</a></li>
+      <!-- SERVICES DROPDOWN -->
+      <li class="dropdown">
+        <a href="#">Services <i class="fa-solid fa-angle-down"></i></a>
+        <ul class="dropdown-menu">
+          <li><a href="graphic-design.html">Graphic Design</a></li>
+          <li><a href="web-design.html">Web Design</a></li>
+          <li><a href="digital-marketing.html">Digital Marketing</a></li>
+          <li><a href="event-management.html">Event Management</a></li>
+          <li><a href="video-production.html">Video Production</a></li>
+        </ul>
+      </li>
+      <li><a href="index.html#why">Why Us</a></li>
+      <li><a href="index.html#portfolio">Portfolio</a></li>
+      <li><a href="index.html#process">Our Process</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <a href="index.html#contact" class="nav-cta">Get a Quote</a>
+    <button class="ham-btn" id="hamBtn">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE DRAWER -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <ul>
+      <li><a href="index.html#home">Home</a></li>
+      <li><a href="index.html#about">About Us</a></li>
+      <li class="drawer-dropdown">
+        <a href="#" id="serviceToggle">Services <i class="fa-solid fa-angle-down"></i></a>
+        <ul class="drawer-submenu" id="serviceMenu">
+          <li><a href="graphic-design.html">Graphic Design</a></li>
+          <li><a href="web-design.html">Web Design</a></li>
+          <li><a href="digital-marketing.html">Digital Marketing</a></li>
+          <li><a href="event-management.html">Event Management</a></li>
+          <li><a href="video-production.html">Video Production</a></li>
+        </ul>
+      </li>
+      <li><a href="index.html#why">Why Us</a></li>
+      <li><a href="index.html#portfolio">Portfolio</a></li>
+      <li><a href="index.html#process">Our Process</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="index.html#contact" class="drawer-cta">Get a Quote</a></li>
+    </ul>
+  </div>
+
+  <!-- ══════════════════════════════════
+  1. HERO SECTION
+══════════════════════════════════ -->
+  <section id="home" class="hero">
+    <canvas class="dot-canvas" id="dotCanvas"></canvas>
+
+    <svg class="conn-svg" viewBox="0 0 1440 860" preserveAspectRatio="xMidYMid slice">
+      <line class="cl" x1="175" y1="95" x2="660" y2="295" />
+      <line class="cl" x1="1265" y1="95" x2="780" y2="295" />
+      <line class="cl" x1="55" y1="360" x2="600" y2="400" />
+      <line class="cl" x1="1385" y1="360" x2="840" y2="400" />
+      <line class="cl" x1="300" y1="670" x2="600" y2="530" />
+      <line class="cl" x1="1140" y1="670" x2="840" y2="530" />
+    </svg>
+
+    <!-- Center logo and text -->
+    <div class="hero-center-wrap">
+      <!-- Center logo icon -->
+      <div class="hero-icon-wrap" id="heroIconWrap">
+        <div class="hic"><img src="we-04.png" alt="Wenzee Logo" class="hero-logo"></div>
+        <div class="hir r1"></div>
+        <div class="hir r2"></div>
+      </div>
+
+      <!-- Center text -->
+      <div class="hero-center">
+        <h1>
+          <span class="hl hl1">Creative Solutions</span>
+          <span class="hl hl2">For Every <em>Business</em></span>
+        </h1>
+
+        <p class="hero-desc">Elevate your brand with innovative and cost-effective creative solutions that help your
+          business stand out and grow online.</p>
+
+        <div class="trust-pill">
+          <div class="avs">
+            <div class="av" style="background:linear-gradient(135deg,#ff6b00,#ffb347)">A</div>
+            <div class="av" style="background:linear-gradient(135deg,#7c4dff,#ce93d8)">B</div>
+            <div class="av" style="background:linear-gradient(135deg,#00bcd4,#80deea)">C</div>
+            <div class="av" style="background:linear-gradient(135deg,#e91e63,#f48fb1)">D</div>
+            <div class="av" style="background:linear-gradient(135deg,#43a047,#a5d6a7)">E</div>
+          </div>
+          <span><b>500+</b> trusted clients</span>
+        </div>
+
+        <div class="hero-btns">
+          <a href="#services" class="btn-violet">View Services <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#contact" class="btn-ghost-dark">Contact Us</a>
+        </div>
+
+        <div class="hero-badges">
+          <span><i class="fa-solid fa-circle-check"></i> Branding</span>
+          <span><i class="fa-solid fa-circle-check"></i> Website Design</span>
+          <span><i class="fa-solid fa-circle-check"></i> Video Production</span>
+          <span><i class="fa-solid fa-circle-check"></i> Digital Marketing</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating cards LEFT -->
+    <div class="fcard fl-1 fa-1" data-aos="fade-right">
+      <div class="fc-ico" style="background:#fff3e6"><i class="fa-solid fa-pen-nib" style="color:#ff6b00"></i></div>
+      <div class="fc-txt"><b>Graphic Design</b><span>Brand Identity</span></div>
+      <div class="fctag orange">New</div>
+    </div>
+    <div class="fcard fl-2 fa-2" data-aos="fade-right" data-aos-delay="100">
+      <div class="fc-ico" style="background:#ede7f6"><i class="fa-solid fa-code" style="color:#7c4dff"></i></div>
+      <div class="fc-txt"><b>Web Design</b><span>UX · Dev</span></div>
+      <i class="fa-solid fa-circle-check fc-ok" style="color:#7c4dff"></i>
+    </div>
+    <div class="fcard fl-3 fa-3" data-aos="fade-right" data-aos-delay="200">
+      <div class="fc-ico" style="background:#fce4ec"><i class="fa-solid fa-video" style="color:#e53935"></i></div>
+      <div class="fc-txt"><b>Video Production</b><span>Corporate · Promo</span></div>
+      <div class="fcplay"><i class="fa-solid fa-play"></i></div>
+    </div>
+
+    <!-- Floating cards RIGHT -->
+    <div class="fcard fr-1 fa-2" data-aos="fade-left">
+      <div class="fc-ico" style="background:#e3f2fd"><i class="fa-solid fa-chart-line" style="color:#1565c0"></i></div>
+      <div class="fc-txt"><b>Digital Marketing</b><span>SEO · Ads · Social</span></div>
+      <div class="fctag blue">Pro</div>
+    </div>
+    <div class="fcard fr-2 fa-1" data-aos="fade-left" data-aos-delay="100">
+      <div class="fc-ico" style="background:#e0f2f1"><i class="fa-solid fa-calendar-check" style="color:#00897b"></i>
+      </div>
+      <div class="fc-txt"><b>Event Management</b><span>Corporate · Expo</span></div>
+      <i class="fa-solid fa-circle-check fc-ok" style="color:#00897b"></i>
+    </div>
+    <div class="fcard fr-3 fa-3" data-aos="fade-left" data-aos-delay="200">
+      <div class="fc-ico" style="background:#e8eaf6"><i class="fa-solid fa-print" style="color:#3949ab"></i></div>
+      <div class="fc-txt"><b>Print Services</b><span>Quality Prints</span></div>
+      <div class="fctag purple">Fast</div>
+    </div>
+
+    <!-- Social icons -->
+    <div class="soc-row">
+      <div class="soc si-yt"><i class="fab fa-youtube"></i></div>
+      <div class="soc si-ig"><i class="fab fa-instagram"></i></div>
+      <div class="soc si-fb"><i class="fab fa-facebook-f"></i></div>
+      <div class="soc si-li"><i class="fab fa-linkedin-in"></i></div>
+      <div class="soc si-x"><i class="fab fa-x-twitter"></i></div>
+    </div>
+
+    <div class="hero-fade-bot"></div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+  2. ABOUT US
+══════════════════════════════════ -->
+  <section id="about" class="about">
+    <div class="about-img-col">
+      <div class="about-img-frame">
+        <div class="aif-inner" id="aboutImgInner">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=900&q=85" alt="Team collaboration">
+        </div>
+      </div>
+      <div class="about-float-img" id="aboutFloatImg">
+        <img src="we-04.png" alt="Creative work">
+      </div>
+      <div class="about-badge">
+        <span class="ab-num" data-t="75">0</span><b>+</b>
+        <p>Projects Done</p>
+      </div>
+    </div>
+
+    <div class="about-text aos-init" data-aos="fade-left">
+      <!-- <div class="sec-label">About Us</div> -->
+      <h2>About <em>Wenzee</em></h2>
+      <p>Wenzee is a creative design and digital solutions studio dedicated to helping businesses build
+        strong and memorable brands.</p>
+      <p>We combine creative thinking, strategic planning, and modern technology to deliver solutions that make brands
+        stand out in today's competitive digital world.</p>
+      <p>Whether it's branding, website development, video production, or marketing, we turn ideas into powerful brand
+        experiences.</p>
+      <!-- <div class="about-stats">
+        <div class="ast"><span class="sn" data-t="120">0</span><b>+</b>
+          <p>Projects</p>
+        </div>
+        <div class="ast"><span class="sn" data-t="50">0</span><b>+</b>
+          <p>Clients</p>
+        </div>
+        <div class="ast"><span class="sn" data-t="6">0</span><b>yr</b>
+          <p>Experience</p>
+        </div>
+      </div> -->
+      <a href="#services" class="btn-orange">Explore Services</a>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+  STATISTICS SECTION (GREEN DIAL STYLE)
+══════════════════════════════════ -->
+  <section class="gd-stats">
+    <div class="gd-stats-container">
+
+      <div class="gd-box">
+        <h2 class="sn" data-target="5">0<b>+</b></h2>
+        <p>Years of Experience</p>
+      </div>
+
+      <div class="gd-divider"></div>
+
+      <div class="gd-box">
+        <h2 class="sn" data-target="10">0<b>+</b></h2>
+        <p>Specialists</p>
+      </div>
+
+      <div class="gd-divider"></div>
+
+      <div class="gd-box">
+        <h2 class="sn" data-target="75">0<b>+</b></h2>
+        <p>Projects Completed</p>
+      </div>
+
+      <div class="gd-divider"></div>
+
+      <div class="gd-box">
+        <h2 class="sn" data-target="97">0<b>%</b></h2>
+        <p>Satisfied Clients</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker">
+    <div class="ticker-track">
+
+      <div class="item"><i class="fa-solid fa-code"></i><span>Web Design</span></div>
+      <div class="item"><i class="fa-solid fa-video"></i><span>Video Production</span></div>
+      <div class="item"><i class="fa-solid fa-bullhorn"></i><span>Digital Marketing</span></div>
+      <div class="item"><i class="fa-solid fa-calendar-check"></i><span>Event Management</span></div>
+      <div class="item"><i class="fa-solid fa-print"></i><span>Print Services</span></div>
+      <div class="item"><i class="fa-solid fa-palette"></i><span>Branding</span></div>
+
+      <!-- Repeat for looping -->
+      <div class="item"><i class="fa-solid fa-code"></i><span>Web Design</span></div>
+      <div class="item"><i class="fa-solid fa-video"></i><span>Video Production</span></div>
+      <div class="item"><i class="fa-solid fa-bullhorn"></i><span>Digital Marketing</span></div>
+      <div class="item"><i class="fa-solid fa-calendar-check"></i><span>Event Management</span></div>
+      <div class="item"><i class="fa-solid fa-print"></i><span>Print Services</span></div>
+      <div class="item"><i class="fa-solid fa-palette"></i><span>Branding</span></div>
+
+    </div>
+  </div>
+
+
+  <!-- ══════════════════════════════════
+  3. SERVICES
+══════════════════════════════════ -->
+  <!-- <section id="services" class="services">
+    <div class="svc-bg-para" id="svcBgPara">
+      <img loading="lazy" src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=1920&q=80" alt="" id="svcBgImg">
+      <div class="svc-tint"></div>
+    </div>
+
+    <div class="sec-head light" data-aos="fade-up">
+      <div class="sec-label light">What We Do</div>
+      <h2>Our Services</h2>
+      <p>Comprehensive creative and digital solutions tailored to your business needs.</p>
+    </div>
+
+    <div class="svc-grid">
+      <div class="svc-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="sc-num">01</div>
+        <div class="sc-icon"><i class="fa-solid fa-pen-nib"></i></div>
+        <h3>Graphic Design</h3>
+        <p>Logos, brochures, marketing materials, and social media graphics designed to capture attention and
+          communicate your brand message effectively.</p>
+        <div class="sc-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
+      </div>
+      <div class="svc-card hot" data-aos="fade-up" data-aos-delay="80">
+        <div class="sc-num">02</div>
+        <div class="sc-icon"><i class="fa-solid fa-video"></i></div>
+        <h3>Video Production</h3>
+        <p>Corporate videos, promotional videos, product showcases, and event videos—from concept to final editing—to
+          increase engagement and brand impact.</p>
+        <div class="sc-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
+      </div>
+      <div class="svc-card" data-aos="fade-up" data-aos-delay="160">
+        <div class="sc-num">03</div>
+        <div class="sc-icon"><i class="fa-solid fa-code"></i></div>
+        <h3>Web Design</h3>
+        <p>Custom responsive websites designed with modern UI/UX principles that convert visitors into loyal customers.
+        </p>
+        <div class="sc-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
+      </div>
+      <div class="svc-card" data-aos="fade-up" data-aos-delay="240">
+        <div class="sc-num">04</div>
+        <div class="sc-icon"><i class="fa-solid fa-chart-line"></i></div>
+        <h3>Digital Marketing</h3>
+        <p>SEO, social media marketing, paid ads, and digital campaigns that strengthen your online presence and
+          generate more leads.</p>
+        <div class="sc-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
+      </div>
+      <div class="svc-card" data-aos="fade-up" data-aos-delay="320">
+        <div class="sc-num">05</div>
+        <div class="sc-icon"><i class="fa-solid fa-calendar-check"></i></div>
+        <h3>Event Management</h3>
+        <p>Professional exhibition and corporate event management ensuring your brand receives maximum visibility and
+          impact.</p>
+        <div class="sc-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
+      </div>
+      <div class="svc-card" data-aos="fade-up" data-aos-delay="400">
+        <div class="sc-num">06</div>
+        <div class="sc-icon"><i class="fa-solid fa-print"></i></div>
+        <h3>Printing & Lead Gen</h3>
+        <p>High-quality printing combined with targeted video marketing campaigns to reach the right audience and
+          generate valuable leads.</p>
+        <div class="sc-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
+      </div>
+    </div>
+  </section> -->
+
+
+
+  
+  <!-- ══════════════════════════════════
+  9. PREMIUM SERVICES SECTION
+  ══════════════════════════════════ -->
+  <section id="premium-services" class="premium-services">
+    <div class="container">
+      <div class="sec-head" data-aos="fade-up">
+        <div class="sec-label">Our Specialized Services</div>
+        <h2>Solutions That <em>Drive</em> Growth</h2>
+        <p>Expertly crafted digital services designed to elevate your brand and maximize your business potential.</p>
+      </div>
+
+      <div class="premium-grid">
+        <!-- Service Card 1 -->
+        <div class="p-card" data-aos="fade-up" data-service="web-design">
+          <div class="pc-icon-wrap">
+            <i class="fa-solid fa-laptop-code"></i>
+          </div>
+          <h3>Website Design</h3>
+          <p>Cutting-edge, responsive websites that convert visitors into loyal customers.</p>
+          <div class="pc-footer">
+            <span>Learn More</span>
+            <i class="fa-solid fa-chevron-right"></i>
+          </div>
+        </div>
+
+        <!-- Service Card 2 -->
+        <div class="p-card" data-aos="fade-up" data-aos-delay="100" data-service="digital-marketing">
+          <div class="pc-icon-wrap">
+            <i class="fa-solid fa-magnifying-glass-chart"></i>
+          </div>
+          <h3>Digital Marketing</h3>
+          <p>Strategic online campaigns that put your brand in front of the right audience.</p>
+          <div class="pc-footer">
+            <span>Learn More</span>
+            <i class="fa-solid fa-chevron-right"></i>
+          </div>
+        </div>
+
+        <!-- Service Card 3 -->
+        <div class="p-card" data-aos="fade-up" data-aos-delay="200" data-service="graphic-design">
+          <div class="pc-icon-wrap">
+            <i class="fa-solid fa-bezier-curve"></i>
+          </div>
+          <h3>Graphic Design</h3>
+          <p>Visual storytelling that creates a lasting impression and strong brand identity.</p>
+          <div class="pc-footer">
+            <span>Learn More</span>
+            <i class="fa-solid fa-chevron-right"></i>
+          </div>
+        </div>
+
+        <!-- Service Card 4 -->
+        <div class="p-card" data-aos="fade-up" data-service="video-production">
+          <div class="pc-icon-wrap">
+            <i class="fa-solid fa-clapperboard"></i>
+          </div>
+          <h3>Video Production</h3>
+          <p>High-quality video content that tells your story and engages your audience emotionally.</p>
+          <div class="pc-footer">
+            <span>Learn More</span>
+            <i class="fa-solid fa-chevron-right"></i>
+          </div>
+        </div>
+
+        <!-- Service Card 5 -->
+        <div class="p-card" data-aos="fade-up" data-aos-delay="100" data-service="event-management">
+          <div class="pc-icon-wrap">
+            <i class="fa-solid fa-calendar-check"></i>
+          </div>
+          <h3>Event Management</h3>
+          <p>Seamless execution of corporate events and exhibitions for maximum brand impact.</p>
+          <div class="pc-footer">
+            <span>Learn More</span>
+            <i class="fa-solid fa-chevron-right"></i>
+          </div>
+        </div>
+
+        <!-- Service Card 6 -->
+        <div class="p-card" data-aos="fade-up" data-aos-delay="200" data-service="branding-solutions">
+          <div class="pc-icon-wrap">
+            <i class="fa-solid fa-award"></i>
+          </div>
+          <h3>Branding Solutions</h3>
+          <p>End-to-end branding strategies that define your market position and voice.</p>
+          <div class="pc-footer">
+            <span>Learn More</span>
+            <i class="fa-solid fa-chevron-right"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Modal -->
+  <div id="serviceModal" class="modal-overlay">
+    <div class="modal-content">
+      <button id="closeModal" class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+
+      <div class="modal-body">
+        <div class="modal-header">
+          <h2 id="modalTitle">Service Title</h2>
+          <div class="price-badge" id="modalPrice">$499</div>
+        </div>
+
+        <p class="modal-desc" id="modalDesc">Detailed description goes here.</p>
+
+        <div class="modal-details-grid">
+          <div class="detail-box">
+            <h4><i class="fa-solid fa-list-check"></i> Key Features</h4>
+            <ul id="modalFeatures"></ul>
+          </div>
+          <div class="detail-box">
+            <h4><i class="fa-solid fa-clock"></i> Timeline</h4>
+            <p id="modalTimeline">2-3 Weeks</p>
+          </div>
+        </div>
+
+        <div class="payment-section">
+          <h4>Secure Payment Methods</h4>
+          <div class="payment-icons">
+            <i class="fa-brands fa-cc-visa"></i>
+            <i class="fa-brands fa-cc-mastercard"></i>
+            <i class="fa-brands fa-paypal"></i>
+            <i class="fa-solid fa-building-columns"></i>
+          </div>
+          <p class="installment-opt" id="modalInstallment">Optional: 50% Upfront, 50% on Completion</p>
+        </div>
+
+        <div class="modal-action">
+          <button class="btn-primary-modal">Get Started Now</button>
+          <button class="btn-secondary-modal">Contact Us</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <!-- ══════════════════════════════════
+  4. WHY CHOOSE US — parallax
+══════════════════════════════════ -->
+  <section id="why" class="why">
+    <div class="why-bg-para" id="whyBgPara">
+      <img loading="lazy" src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=1920&q=80" alt="" id="whyBgImg">
+      <div class="why-tint"></div>
+    </div>
+
+    <div class="why-body">
+      <div class="sec-head light" data-aos="fade-up">
+        <div class="sec-label light" style="color: white;">Why Choose Us</div>
+        <h2 style="color: white;">Built on Real Values</h2>
+        <p>Six pillars that make every project extraordinary and every client relationship enduring.</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="wc-icon"><i class="fa-solid fa-fire"></i></div>
+          <h3>Hard Work</h3>
+          <p>We go the extra mile with dedication and commitment to deliver meaningful results for every client.</p>
+        </div>
+        <div class="why-card" data-aos="fade-up" data-aos-delay="80">
+          <div class="wc-icon"><i class="fa-solid fa-eye"></i></div>
+          <h3>Transparency</h3>
+          <p>Clear communication and honesty build long-lasting relationships and trust with our clients.</p>
+        </div>
+        <div class="why-card" data-aos="fade-up" data-aos-delay="160">
+          <div class="wc-icon"><i class="fa-solid fa-lightbulb"></i></div>
+          <h3>Innovation</h3>
+          <p>We constantly explore new ideas, trends, and technologies to provide cutting-edge creative solutions.</p>
+        </div>
+        <div class="why-card" data-aos="fade-up" data-aos-delay="240">
+          <div class="wc-icon"><i class="fa-solid fa-people-group"></i></div>
+          <h3>Best Teamwork</h3>
+          <p>Our collaborative team approach ensures seamless execution and exceptional project results every time.</p>
+        </div>
+        <div class="why-card" data-aos="fade-up" data-aos-delay="320">
+          <div class="wc-icon"><i class="fa-solid fa-star"></i></div>
+          <h3>Excellence</h3>
+          <p>We focus on delivering premium quality in every single project we undertake for our clients.</p>
+        </div>
+        <div class="why-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="wc-icon"><i class="fa-solid fa-rocket"></i></div>
+          <h3>Fast Growth</h3>
+          <p>Our strategies help businesses scale quickly with smart and efficient marketing solutions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+  5. VISION MISSION STRATEGY
+══════════════════════════════════ -->
+  <section id="vision" class="vision">
+    <div class="sec-head" data-aos="fade-up">
+      <!-- <div class="sec-label">Our Direction</div> -->
+      <h2>Vision, Mission<br>& Strategies</h2>
+    </div>
+
+    <div class="vms-grid">
+      <div class="vms-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="vms-icon"><i class="fa-solid fa-eye"></i></div>
+        <h3>Our Vision</h3>
+        <p>To create impactful designs and digital experiences that inspire audiences and strengthen brand identity
+          across all platforms.</p>
+      </div>
+      <div class="vms-card accent" data-aos="fade-up" data-aos-delay="120">
+        <div class="vms-icon"><i class="fa-solid fa-bullseye"></i></div>
+        <h3>Our Mission</h3>
+        <p>To deliver creative, high-quality, and meaningful design solutions that help businesses stand out,
+          communicate effectively, and grow successfully.</p>
+      </div>
+      <div class="vms-card" data-aos="fade-up" data-aos-delay="240">
+        <div class="vms-icon"><i class="fa-solid fa-chess"></i></div>
+        <h3>Our Strategies</h3>
+        <ul class="strat-list">
+          <li><i class="fa-solid fa-check"></i> Creative Excellence</li>
+          <li><i class="fa-solid fa-check"></i> Client Collaboration</li>
+          <li><i class="fa-solid fa-check"></i> Consistent Branding</li>
+          <li><i class="fa-solid fa-check"></i> Innovation & Latest Trends</li>
+          <li><i class="fa-solid fa-check"></i> Result-Oriented Design</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+  6. PORTFOLIO
+══════════════════════════════════ -->
+  <section id="portfolio" class="portfolio">
+    <div class="sec-head" data-aos="fade-up">
+      <div class="sec-label">Our Work</div>
+      <h2>Our Recent Work</h2>
+      <p>Explore some of the branding, design, web, and video projects we have delivered for our clients.</p>
+    </div>
+
+    <!-- Filter tabs -->
+    <div class="port-tabs" data-aos="fade-up">
+      <button class="ptab active" data-filter="all">All</button>
+      <button class="ptab" data-filter="branding">Branding</button>
+      <button class="ptab" data-filter="web">Websites</button>
+      <button class="ptab" data-filter="video">Video</button>
+      <button class="ptab" data-filter="marketing">Marketing</button>
+    </div>
+
+    <div class="port-grid" id="portGrid">
+      <div class="port-item" data-cat="branding" data-aos="fade-up" data-aos-delay="0">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&q=80" alt="Branding Project">
+        <div class="pi-overlay">
+          <div class="pi-tag">Branding</div>
+          <h4>Brand Identity Design</h4>
+          <p>Complete brand system for a tech startup</p>
+          <div class="pi-link"><i class="fa-solid fa-arrow-up-right"></i></div>
+        </div>
+      </div>
+      <div class="port-item tall" data-cat="web" data-aos="fade-up" data-aos-delay="60">
+        <img loading="lazy" src="images/e-comm.jpeg" alt="Web Project">
+        <div class="pi-overlay">
+          <div class="pi-tag">Website</div>
+          <h4>E-Commerce Platform</h4>
+          <p>Full UX/UI & development</p>
+          <div class="pi-link"><i class="fa-solid fa-arrow-up-right"></i></div>
+        </div>
+      </div>
+      <div class="port-item" data-cat="video" data-aos="fade-up" data-aos-delay="120">
+        <img loading="lazy" src="images/vid.jpg" alt="Video Project">
+        <div class="pi-overlay">
+          <div class="pi-tag">Video</div>
+          <h4>Corporate Brand Film</h4>
+          <p>2-min brand story video</p>
+          <div class="pi-link"><i class="fa-solid fa-arrow-up-right"></i></div>
+        </div>
+      </div>
+      <div class="port-item" data-cat="marketing" data-aos="fade-up" data-aos-delay="180">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?w=600&q=80" alt="Marketing">
+        <div class="pi-overlay">
+          <div class="pi-tag">Marketing</div>
+          <h4>Social Media Campaign</h4>
+          <p>300% growth in 3 months</p>
+          <div class="pi-link"><i class="fa-solid fa-arrow-up-right"></i></div>
+        </div>
+      </div>
+      <div class="port-item tall" data-cat="branding" data-aos="fade-up" data-aos-delay="240">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1626785774625-ddcddc3445e9?w=600&q=80" alt="Logo Design">
+        <div class="pi-overlay">
+          <div class="pi-tag">Branding</div>
+          <h4>Logo & Visual Identity</h4>
+          <p>Modern logo system & brand guide</p>
+          <div class="pi-link"><i class="fa-solid fa-arrow-up-right"></i></div>
+        </div>
+      </div>
+      <div class="port-item" data-cat="web" data-aos="fade-up" data-aos-delay="300">
+        <img loading="lazy" src="images/gold.jpeg" alt="Analytics">
+        <div class="pi-overlay">
+          <div class="pi-tag">Website</div>
+          <h4>Personal Portfolio</h4>
+          <p>A modern portfolio highlighting my EEE projects, technical skills, and achievements.</p>
+          <div class="pi-link"><i class="fa-solid fa-arrow-up-right"></i></div>
+        </div>
+      </div>
+      <div class="port-item" data-cat="web" data-aos="fade-up" data-aos-delay="300">
+        <img loading="lazy" src="images/selvam.jpeg" alt="Analytics">
+        <div class="pi-overlay">
+          <div class="pi-tag">Website</div>
+          <h4>Personal Portfolio</h4>
+          <p>A modern portfolio highlighting my MCA projects, technical skills, and achievements.</p>
+          <div class="pi-link"><i class="fa-solid fa-arrow-up-right"></i></div>
+        </div>
+      </div>
+      <div class="port-item" data-cat="web" data-aos="fade-up" data-aos-delay="300">
+        <img loading="lazy" src="images/sgtotri.jpeg" alt="Analytics">
+        <div class="pi-overlay">
+          <div class="pi-tag">Website</div>
+          <h4>Travel Agency</h4>
+            <p>Explore and book amazing travel destinations with ease and comfort.</p>
+          <div class="pi-link"><i class="fa-solid fa-arrow-up-right"></i></div>
+        </div>
+      </div>
+      <div class="port-item" data-cat="web" data-aos="fade-up" data-aos-delay="300">
+        <img loading="lazy" src="images/venture.jpeg" alt="Analytics">
+        <div class="pi-overlay">
+          <div class="pi-tag">Website</div>
+          <h4>Digital & Creative Solutions</h4>
+            <p>Expert in digital marketing, video editing, event management, and creative graphic design solutions.</p>
+          <div class="pi-link"><i class="fa-solid fa-arrow-up-right"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+  7. OUR PROCESS — animated timeline
+══════════════════════════════════ -->
+  <section id="process" class="process">
+    <div class="proc-bg-para" id="procBgPara">
+      <!-- <img loading="lazy" src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1920&q=80" alt="" id="procBgImg"> -->
+      <div class="proc-tint"></div>
+    </div>
+
+    <div class="proc-body">
+      <div class="sec-head light" data-aos="fade-up">
+        <div class="sec-label light">How We Work</div>
+        <h2>Our Process</h2>
+        <p>A clear, transparent workflow from start to growth.</p>
+      </div>
+
+      <div class="proc-steps">
+        <div class="proc-line"></div>
+        <div class="proc-step" data-aos="fade-up" data-aos-delay="0">
+          <div class="ps-num">01</div>
+          <div class="ps-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+          <h3>Discovery</h3>
+          <p>Understanding your brand, goals, and target audience to lay a strong foundation.</p>
+        </div>
+        <div class="proc-step" data-aos="fade-up" data-aos-delay="150">
+          <div class="ps-num">02</div>
+          <div class="ps-icon"><i class="fa-solid fa-chess-board"></i></div>
+          <h3>Strategy</h3>
+          <p>Creating a creative and marketing plan tailored specifically to your business needs.</p>
+        </div>
+        <div class="proc-step" data-aos="fade-up" data-aos-delay="300">
+          <div class="ps-num">03</div>
+          <div class="ps-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+          <h3>Design & Build</h3>
+          <p>Crafting impactful visuals, websites, and campaigns that connect with your audience.</p>
+        </div>
+        <div class="proc-step" data-aos="fade-up" data-aos-delay="450">
+          <div class="ps-num">04</div>
+          <div class="ps-icon"><i class="fa-solid fa-rocket"></i></div>
+          <h3>Launch & Growth</h3>
+          <p>Executing campaigns and continuously helping your brand scale and grow online.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+  8. CONTACT + FOOTER
+══════════════════════════════════ -->
+  <section id="contact" class="contact">
+    <div class="contact-inner">
+
+      <!-- Left: info -->
+      <div class="contact-info" data-aos="fade-right">
+        <div class="sec-label">Get In Touch</div>
+        <h2>Ready To Grow<br>Your Business?</h2>
+        <p>Tell us about your project and we'll craft something extraordinary together.</p>
+
+        <div class="ci-items">
+          <div class="ci-item">
+            <div class="ci-icon"><i class="fa-solid fa-phone"></i></div>
+            <div><b>Phone</b><span>+91 88380 53770</span></div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div><b>Email</b><span>wenzee.design@gmail.com</span></div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div><b>Location</b><span>Tenkasi, Tamil Nadu, India</span></div>
+          </div>
+        </div>
+
+        <div class="ci-socials">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- Right: form -->
+      <div class="contact-form" data-aos="fade-left">
+        <div class="form-card">
+          <h3>Send a Message</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" id="userName" placeholder="John Doe">
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" id="userEmail" placeholder="john@example.com">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" id="userPhone" placeholder="+91 00000 00000">
+          </div>
+          <div class="form-group">
+            <label>Your Message</label>
+            <textarea id="userMessage" rows="5" placeholder="Tell us about your project..."></textarea>
+          </div>
+          <button class="form-submit" id="sendMessageBtn">
+            Send Message <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="foot-top">
+      <div class="ft-brand">
+        <div class="ft-logo-wrap">
+          <img loading="lazy" src="we-03.png" alt="Wenzee Logo" style="height: 36px; width: auto; object-fit: contain;">
+          <span>Wenzee</span>
+        </div>
+        <p class="ft-tagline">Design • Web • Video</p>
+        <p class="ft-desc">We create impactful branding, design, and marketing solutions for businesses looking to stand
+          out and grow online.</p>
+      </div>
+
+      <div class="ft-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="index.html#about">About Us</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#portfolio">Portfolio</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="ft-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="graphic-design.html">Graphic Design</a></li>
+          <li><a href="web-design.html">Web Design</a></li>
+          <li><a href="video-production.html">Video Production</a></li>
+          <li><a href="digital-marketing.html">Digital Marketing</a></li>
+          <li><a href="event-management.html">Event Management</a></li>
+        </ul>
+      </div>
+
+      <div class="ft-col">
+        <h4>Follow Us</h4>
+        <div class="ft-socials">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+        <div class="ft-newsletter">
+          <p>Stay updated</p>
+          <div class="nl-row">
+            <input type="email" placeholder="Your email">
+            <button><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© 2026 Wenzee. All Rights Reserved.</span>
+      <span>Made with <i class="fa-solid fa-heart" style="color:var(--orange)"></i> in Chennai</span>
+    </div>
+  </footer>
+
+  <!-- AOS Library & Scripts -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script defer src="script.js"></script>
+</body>
+
+</html>

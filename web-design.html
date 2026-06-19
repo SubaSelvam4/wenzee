@@ -1,0 +1,1260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Design Services | Premium Agency</title>
+
+    <!-- Google Fonts: Bricolage Grotesque for headings, DM Sans for body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap"
+        rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- AOS Animation CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+    <style>
+        /* CSS variables for styling */
+        :root {
+            /* Primary: Deep Blue/Purple */
+            --primary-color: #4A00E0;
+            --primary-light: #8E2DE2;
+            /* Accent: Cyan/Gradient */
+            --accent-color: #00F2FE;
+            --accent-hover: #4FACFE;
+            /* Backgrounds */
+            --bg-white: #ffffff;
+            --bg-light: #f4f7fe;
+            --bg-glass: rgba(255, 255, 255, 0.7);
+            /* Text Colors */
+            --text-dark: #0f172a;
+            --text-body: #475569;
+            --text-light: #ffffff;
+            /* UI Elements */
+            --shadow-sm: 0 4px 15px rgba(0, 0, 0, 0.03);
+            --shadow-md: 0 10px 30px rgba(74, 0, 224, 0.08);
+            --shadow-lg: 0 15px 40px rgba(74, 0, 224, 0.12);
+            --shadow-hover: 0 20px 40px rgba(74, 0, 224, 0.18);
+            --radius-md: 16px;
+            --radius-lg: 24px;
+            --transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        /* Basic Setup */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            color: var(--text-body);
+            background-color: var(--bg-white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: 'Bricolage Grotesque', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.2;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 80px 0;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px 36px;
+            border-radius: 50px;
+            font-family: 'Bricolage Grotesque', sans-serif;
+            font-weight: 600;
+            font-size: 16px;
+            cursor: pointer;
+            transition: var(--transition);
+            border: 2px solid transparent;
+            gap: 12px;
+            position: relative;
+            z-index: 1;
+            overflow: hidden;
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            transition: var(--transition);
+            opacity: 0;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary-light), var(--primary-color));
+            color: var(--text-light);
+            box-shadow: 0 10px 25px rgba(74, 0, 224, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 35px rgba(74, 0, 224, 0.4);
+            color: var(--text-light);
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+        }
+
+        .btn-accent {
+            background: linear-gradient(135deg, var(--accent-hover), var(--accent-color));
+            color: var(--text-dark);
+            box-shadow: 0 10px 25px rgba(0, 242, 254, 0.3);
+        }
+
+        .btn-accent:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 35px rgba(0, 242, 254, 0.4);
+            color: var(--text-dark);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--primary-color);
+            border-color: var(--primary-color);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px rgba(74, 0, 224, 0.2);
+        }
+
+        /* Global Section Title */
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            font-size: 42px;
+            margin-bottom: 15px;
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-hover));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline-block;
+        }
+
+        .section-header p {
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 18px;
+            color: var(--text-body);
+        }
+
+        /* Breadcrumb Banner Section */
+        .breadcrumb-banner {
+            width: 100%;
+            height: 120px;
+            background: var(--bg-light);
+            position: relative;
+            z-index: 10;
+            display: flex;
+            align-items: center;
+            margin-top: 60px;
+            /* Offset for navbar */
+            border-bottom: 1px solid rgba(0, 0, 0, 0.03);
+        }
+
+        .breadcrumb-banner .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0;
+        }
+
+        .bb-left {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 15px;
+            color: var(--text-body);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .bb-left a {
+            color: var(--text-body);
+            text-decoration: none;
+            transition: var(--transition);
+            font-weight: 500;
+        }
+
+        .bb-left a:hover {
+            color: var(--primary-color);
+        }
+
+        .bb-left .separator {
+            color: #cbd5e1;
+            font-size: 12px;
+        }
+
+        .bb-left .current {
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-hover));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 600;
+        }
+
+        .bb-right h1 {
+            font-family: 'Bricolage Grotesque', sans-serif;
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin: 0;
+        }
+
+        /* 1. Hero Section */
+        .hero-modern {
+            padding: 100px 0;
+            background-color: var(--bg-white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Subtle hero background gradient */
+        .hero-modern::before {
+            content: '';
+            position: absolute;
+            top: -10%;
+            left: -5%;
+            width: 400px;
+            height: 400px;
+            background: rgba(0, 242, 254, 0.1);
+            filter: blur(80px);
+            border-radius: 50%;
+            z-index: 0;
+        }
+
+        .hero-modern::after {
+            content: '';
+            position: absolute;
+            bottom: -10%;
+            right: -5%;
+            width: 500px;
+            height: 500px;
+            background: rgba(74, 0, 224, 0.08);
+            filter: blur(100px);
+            border-radius: 50%;
+            z-index: 0;
+        }
+
+        .hero-modern .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Left Side: Text */
+        .hero-text-content {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .hero-small-head {
+            font-family: 'Bricolage Grotesque', sans-serif;
+            font-size: 14px;
+            color: var(--primary-color);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            background: rgba(74, 0, 224, 0.08);
+            padding: 8px 16px;
+            border-radius: 50px;
+            display: inline-block;
+        }
+
+        .hero-modern h1 {
+            font-size: clamp(48px, 6vw, 68px);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 25px;
+            color: var(--text-dark);
+            letter-spacing: -1.5px;
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-hover));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-modern p {
+            font-size: 19px;
+            color: var(--text-body);
+            margin-bottom: 40px;
+            max-width: 95%;
+            line-height: 1.7;
+        }
+
+        .hero-btn-group {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        /* Right Side: Mockup Image */
+        .hero-images-wrap {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .hero-images-wrap img {
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-hover);
+            transform: perspective(1000px) rotateY(-5deg) rotateX(5deg);
+            transition: var(--transition);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+
+        .hero-images-wrap:hover img {
+            transform: perspective(1000px) rotateY(0deg) rotateX(0deg);
+        }
+
+        /* Floating elements for hero mockup */
+        .floating-badge {
+            position: absolute;
+            background: var(--bg-glass);
+            backdrop-filter: blur(10px);
+            padding: 15px 25px;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-md);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            z-index: 3;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        .fb-1 {
+            top: 10%;
+            left: -10%;
+            animation-delay: 0s;
+        }
+
+        .fb-2 {
+            bottom: 15%;
+            right: -10%;
+            animation-delay: 1.5s;
+        }
+
+        .floating-badge i {
+            font-size: 24px;
+            color: var(--primary-color);
+        }
+
+        .floating-badge span {
+            font-family: 'Bricolage Grotesque', sans-serif;
+            font-weight: 700;
+            color: var(--text-dark);
+            font-size: 15px;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+
+            100% {
+                transform: translateY(0px);
+            }
+        }
+
+        /* 2. About Section */
+        .about-section {
+            background-color: var(--bg-light);
+            position: relative;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-img {
+            position: relative;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .about-img img {
+            transition: transform 0.7s ease;
+        }
+
+        .about-img:hover img {
+            transform: scale(1.03);
+        }
+
+        .about-content h2 {
+            font-size: 42px;
+            color: var(--text-dark);
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-hover));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline-block;
+        }
+
+        .about-content p {
+            font-size: 18px;
+            color: var(--text-body);
+            margin-bottom: 20px;
+        }
+
+        /* 3. Why Choose Us */
+        .why-section {
+            background-color: var(--bg-white);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .feature-card {
+            background: var(--bg-white);
+            padding: 40px 30px;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-sm);
+            text-align: left;
+            transition: var(--transition);
+            border: 1px solid rgba(0, 0, 0, 0.03);
+            position: relative;
+            z-index: 1;
+            overflow: hidden;
+        }
+
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            background: linear-gradient(135deg, rgba(74, 0, 224, 0.03), rgba(0, 242, 254, 0.05));
+            z-index: -1;
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-hover);
+            border-color: rgba(74, 0, 224, 0.1);
+        }
+
+        .feature-card:hover::before {
+            opacity: 1;
+        }
+
+        .feature-icon {
+            width: 65px;
+            height: 65px;
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+            color: var(--bg-white);
+            font-size: 24px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 25px;
+            box-shadow: 0 10px 20px rgba(74, 0, 224, 0.2);
+        }
+
+        .feature-card h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: var(--text-dark);
+        }
+
+        /* 4. Services Section */
+        .services-section {
+            background-color: var(--bg-light);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--bg-glass);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            padding: 40px 30px;
+            border-radius: var(--radius-lg);
+            transition: var(--transition);
+            box-shadow: var(--shadow-sm);
+            text-align: center;
+        }
+
+        .service-card:hover {
+            box-shadow: var(--shadow-hover);
+            transform: translateY(-5px);
+            background: var(--bg-white);
+        }
+
+        .service-icon {
+            font-size: 40px;
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-hover));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        .service-card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: var(--text-dark);
+        }
+
+        /* 5. Portfolio Section */
+        .portfolio-section {
+            background-color: var(--bg-white);
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+        }
+
+        .portfolio-item {
+            position: relative;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            aspect-ratio: 16/10;
+            background: radial-gradient(circle, var(--bg-light) 0%, #e2e8f0 100%);
+        }
+
+        .portfolio-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top center;
+            transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        .portfolio-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(15, 23, 42, 0.95), rgba(15, 23, 42, 0.2));
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 40px;
+            opacity: 0;
+            transition: all 0.4s ease;
+        }
+
+        .portfolio-item:hover img {
+            transform: scale(1.05);
+        }
+
+        .portfolio-item:hover .portfolio-overlay {
+            opacity: 1;
+        }
+
+        .portfolio-overlay span {
+            color: var(--accent-color);
+            font-family: 'DM Sans', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            transform: translateY(20px);
+            transition: transform 0.4s ease 0.1s;
+        }
+
+        .portfolio-overlay h3 {
+            color: var(--text-light);
+            font-size: 28px;
+            transform: translateY(20px);
+            transition: transform 0.4s ease 0.2s;
+        }
+
+        .portfolio-item:hover .portfolio-overlay span,
+        .portfolio-item:hover .portfolio-overlay h3 {
+            transform: translateY(0);
+        }
+
+        /* 6. Process Section */
+        .process-section {
+            background-color: var(--bg-light);
+            padding: 100px 0;
+        }
+
+        .timeline-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            position: relative;
+        }
+
+        .timeline-step {
+            background: var(--bg-white);
+            padding: 40px 30px;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-sm);
+            position: relative;
+            transition: var(--transition);
+            border: 1px solid rgba(0, 0, 0, 0.03);
+            text-align: center;
+        }
+
+        .timeline-step:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .step-number-badge {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+            color: white;
+            font-family: 'Bricolage Grotesque', sans-serif;
+            font-size: 22px;
+            font-weight: 700;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            top: -25px;
+            left: 50%;
+            transform: translateX(-50%);
+            box-shadow: 0 8px 20px rgba(74, 0, 224, 0.3);
+        }
+
+        .timeline-step h4 {
+            font-size: 22px;
+            margin-top: 15px;
+            margin-bottom: 10px;
+            color: var(--primary-color);
+        }
+
+        .timeline-step p {
+            font-size: 15px;
+            color: var(--text-body);
+            margin: 0;
+        }
+
+        /* 7. CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-light) 50%, #6610f2 100%);
+            padding: 100px 0;
+            text-align: center;
+            color: var(--text-light);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            background-image: radial-gradient(circle at right top, rgba(0, 242, 254, 0.2) 0%, transparent 50%),
+                radial-gradient(circle at left bottom, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+        }
+
+        .cta-section .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .cta-section h2 {
+            color: var(--text-light);
+            font-size: 52px;
+            margin-bottom: 25px;
+            letter-spacing: -1px;
+        }
+
+        .cta-section p {
+            font-size: 22px;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* 8. Testimonials Section */
+        .testimonials-section {
+            background-color: var(--bg-white);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background: var(--bg-light);
+            padding: 40px;
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(0, 0, 0, 0.03);
+            position: relative;
+            transition: var(--transition);
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+            background: var(--bg-white);
+        }
+
+        .stars {
+            color: #FFB800;
+            margin-bottom: 20px;
+            font-size: 15px;
+        }
+
+        .quote-text {
+            font-size: 17px;
+            color: var(--text-dark);
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .client-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .client-img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: rgba(74, 0, 224, 0.1);
+            color: var(--primary-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: bold;
+            font-family: 'Bricolage Grotesque', sans-serif;
+        }
+
+        .client-details h4 {
+            font-size: 18px;
+            color: var(--text-dark);
+            margin-bottom: 2px;
+        }
+
+        .client-details span {
+            font-size: 14px;
+            color: var(--text-body);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+
+            .features-grid,
+            .services-grid,
+            .timeline-grid,
+            .testimonials-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .breadcrumb-banner {
+                height: auto;
+                padding: 30px 0;
+            }
+
+            .breadcrumb-banner .container {
+                flex-direction: column;
+                justify-content: center;
+                text-align: center;
+                gap: 12px;
+            }
+
+            .bb-right h1 {
+                font-size: 24px;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-img {
+                order: -1;
+            }
+
+            .features-grid,
+            .services-grid,
+            .portfolio-grid,
+            .timeline-grid,
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-modern .container {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 50px;
+            }
+
+            .hero-text-content {
+                align-items: center;
+            }
+
+            .hero-modern p {
+                max-width: 100%;
+            }
+
+            .hero-modern h1 {
+                font-size: 40px;
+            }
+
+            .hero-btn-group {
+                justify-content: center;
+            }
+
+            .floating-badge {
+                display: none;
+                /* Hide on mobile to simplify */
+            }
+        }
+    </style>
+    <!-- AOS Animation CSS -->
+</head>
+
+<body class="theme-web-design">
+
+
+
+    <!-- Breadcrumb Banner Section -->
+    <section class="breadcrumb-banner">
+        <div class="container" data-aos="fade-down">
+            <div class="bb-left">
+                <a href="index.html">Home</a> / <a href="index.html#services">Services</a> / <span>Web Design</span>
+            </div>
+            <div class="bb-right">
+                <h1>Web Design Services</h1>
+            </div>
+        </div>
+    </section>
+
+    <!-- 1. Hero Section -->
+    <section class="hero-modern" id="home">
+        <div class="container">
+            <!-- Left Side: Text Content -->
+            <div class="hero-text-content" data-aos="fade-right">
+                <div class="hero-small-head">Premium Agency Standards</div>
+                <h1><span class="text-gradient">Professional</span><br>Web Design Services</h1>
+                <p>
+                    We build modern, responsive, and high-performance websites that help businesses grow online. Elevate
+                    your digital presence with engaging user experiences and robust web architectures.
+                </p>
+                <div class="hero-btn-group">
+                    <a href="#portfolio" class="btn btn-outline">
+                        View Portfolio
+                    </a>
+                    <a href="index.html#contact" class="btn btn-primary">
+                        Start Your Project <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Side: Mockup Image -->
+            <div class="hero-images-wrap" data-aos="fade-left" data-aos-delay="100">
+                <div class="floating-badge fb-1">
+                    <i class="fa-solid fa-code"></i>
+                    <span>Clean Code</span>
+                </div>
+                <!-- Premium Laptop Mockup image -->
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                    alt="Modern Web Design Workspace">
+                <div class="floating-badge fb-2">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                    <span>Responsive UI</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-img" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                        alt="Web Design Process and Planning">
+                </div>
+                <div class="about-content" data-aos="fade-left">
+                    <h2>Modern Websites Built for Performance</h2>
+                    <p>In today's digital landscape, your website is often the first interaction a potential customer
+                        has with your business. A professional website design establishes credibility and acts as a
+                        powerful marketing tool.</p>
+                    <p>We blend striking aesthetics with intelligent user experience (UX) to create websites that are
+                        not just visually stunning, but also intuitive, accessible, and engineered to convert visitors
+                        into loyal customers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Why Choose Us Section -->
+    <section class="why-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Why Choose Our Web Design</h2>
+                <p>We deliver cutting-edge websites tailored to exceed modern web standards.</p>
+            </div>
+
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon"><i class="fa-solid fa-mobile-button"></i></div>
+                    <h3>Responsive Design</h3>
+                    <p>Flawless experiences across all devices, ensuring your site looks perfect on mobile, tablet, and
+                        desktop screens.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                    <h3>SEO Friendly Structure</h3>
+                    <p>Built with core Web Vitals and SEO best practices in mind, helping you rank higher on search
+                        engines from day one.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon"><i class="fa-solid fa-gauge-high"></i></div>
+                    <h3>Fast Loading Speed</h3>
+                    <p>Optimized assets and clean codebase resulting in lightning-fast load times that boost user
+                        retention and conversion rates.</p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-icon"><i class="fa-solid fa-users"></i></div>
+                    <h3>User Friendly Interface</h3>
+                    <p>Intuitive navigation and accessible UI/UX design that guides users effortlessly through your
+                        content and services.</p>
+                </div>
+                <!-- Feature 5 -->
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="feature-icon"><i class="fa-solid fa-palette"></i></div>
+                    <h3>Custom Website Design</h3>
+                    <p>Unique, bespoke designs crafted from scratch to perfectly reflect your brand identity. No
+                        cookie-cutter templates.</p>
+                </div>
+                <!-- Feature 6 -->
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Secure Development</h3>
+                    <p>Implementation of robust security protocols and standard practices to protect your website and
+                        user data.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Services Section -->
+    <section class="services-section container" id="services">
+        <div class="section-header" data-aos="fade-up">
+            <h2>Web Design Services</h2>
+            <p>Comprehensive web solutions scalable for startups, agencies, and enterprises.</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card" data-aos="zoom-in" data-aos-delay="100">
+                <i class="fa-solid fa-building service-icon"></i>
+                <h3>Business Website Design</h3>
+                <p>Professional corporate sites designed to establish your authority and generate B2B leads.</p>
+            </div>
+
+            <div class="service-card" data-aos="zoom-in" data-aos-delay="200">
+                <i class="fa-solid fa-cart-shopping service-icon"></i>
+                <h3>Ecommerce Development</h3>
+                <p>High-converting online stores packed with secure payment gateways and smooth checkout flows.</p>
+            </div>
+
+            <div class="service-card" data-aos="zoom-in" data-aos-delay="300">
+                <i class="fa-solid fa-crosshairs service-icon"></i>
+                <h3>Landing Page Design</h3>
+                <p>Focused, targeted single pages built specifically to maximize campaign conversions.</p>
+            </div>
+
+            <div class="service-card" data-aos="zoom-in" data-aos-delay="400">
+                <i class="fa-solid fa-object-group service-icon"></i>
+                <h3>UI/UX Design</h3>
+                <p>Strategic user interface design wireframing and prototyping for seamless digital products.</p>
+            </div>
+
+            <div class="service-card" data-aos="zoom-in" data-aos-delay="500">
+                <i class="fa-solid fa-arrows-rotate service-icon"></i>
+                <h3>Website Redesign</h3>
+                <p>Breathing new life into outdated websites with modern aesthetics and improved performance.</p>
+            </div>
+
+            <div class="service-card" data-aos="zoom-in" data-aos-delay="600">
+                <i class="fa-solid fa-screwdriver-wrench service-icon"></i>
+                <h3>Website Maintenance</h3>
+                <p>Ongoing support, backups, and security updates to keep your website running flawlessly.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Portfolio Section -->
+    <section class="portfolio-section" id="portfolio">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Our Web Portfolio</h2>
+                <p>Explore some of our latest beautifully designed and expertly developed modern websites.</p>
+            </div>
+
+            <div class="portfolio-grid">
+                <!-- Project 1 -->
+                <div class="portfolio-item" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                        alt="Tech Startup Landing Page">
+                    <div class="portfolio-overlay">
+                        <span>Corporate Site</span>
+                        <h3>FinTech Analytics Dashboard</h3>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="portfolio-item" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1523412552243-988924b1237c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                        alt="Ecommerce Storefront Design">
+                    <div class="portfolio-overlay">
+                        <span>Ecommerce</span>
+                        <h3>Premium Fashion Store</h3>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="portfolio-item" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1481481100125-1e3ccb893a74?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                        alt="Creative Agency Portfolio Site">
+                    <div class="portfolio-overlay">
+                        <span>Portfolio Site</span>
+                        <h3>Digital Creative Agency</h3>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="portfolio-item" data-aos="fade-up" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1551288049-bbbda53bba01?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                        alt="SaaS Web Application UI">
+                    <div class="portfolio-overlay">
+                        <span>Web App UI</span>
+                        <h3>Cloud Task Manager</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Design Process Section -->
+    <section class="process-section" id="process">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Website Development Process</h2>
+                <p>Our structured, step-by-step workflow guarantees transparent communication and stellar delivery.</p>
+            </div>
+
+            <div class="timeline-grid">
+                <div class="timeline-step" data-aos="fade-up" data-aos-delay="100">
+                    <div class="step-number-badge">1</div>
+                    <h4>Planning</h4>
+                    <p>Defining goals, target audience, sitemap structure, and gathering project requirements.</p>
+                </div>
+
+                <div class="timeline-step" data-aos="fade-up" data-aos-delay="200">
+                    <div class="step-number-badge">2</div>
+                    <h4>Wireframing</h4>
+                    <p>Creating skeletal layouts and user flows to establish the foundational architecture.</p>
+                </div>
+
+                <div class="timeline-step" data-aos="fade-up" data-aos-delay="300">
+                    <div class="step-number-badge">3</div>
+                    <h4>Design</h4>
+                    <p>Applying colors, typography, imagery, and creating high-fidelity interactive prototypes.</p>
+                </div>
+
+                <div class="timeline-step" data-aos="fade-up" data-aos-delay="400">
+                    <div class="step-number-badge">4</div>
+                    <h4>Development</h4>
+                    <p>Translating the approved designs into clean, responsive, and functional front-end code.</p>
+                </div>
+
+                <div class="timeline-step" data-aos="fade-up" data-aos-delay="500">
+                    <div class="step-number-badge">5</div>
+                    <h4>Testing</h4>
+                    <p>Rigorous cross-browser testing, mobile optimization, and performance quality assurance.</p>
+                </div>
+
+                <div class="timeline-step" data-aos="fade-up" data-aos-delay="600">
+                    <div class="step-number-badge">6</div>
+                    <h4>Launch</h4>
+                    <p>Final review, domain setup, hosting configuration, and making your website live to the world.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Call To Action -->
+    <section class="cta-section">
+        <div class="container" data-aos="zoom-in">
+            <h2>Let's Build Your Website</h2>
+            <p>Join hundreds of businesses that have transformed their digital presence. Let's discuss your next big
+                project.</p>
+            <a href="index.html#contact" class="btn btn-primary"
+                style="background:#fff; color:var(--text-dark); border:none; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">Start
+                Your Project <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- 8. Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Client Testimonials</h2>
+                <p>Don't just take our word for it. Hear what our partners have to say.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="quote-text">"Working with them was a seamless experience. Our new ecommerce site is
+                        incredibly fast, and we've seen a 40% increase in conversions since the relaunch!"</p>
+                    <div class="client-info">
+                        <div class="client-img">M</div>
+                        <div class="client-details">
+                            <h4>Michael Ross</h4>
+                            <span>Founder, RetailTech</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="quote-text">"The UI/UX design process was brilliant. They truly understood our complex
+                        SaaS product and designed a dashboard that our users find incredibly intuitive."</p>
+                    <div class="client-info">
+                        <div class="client-img">E</div>
+                        <div class="client-details">
+                            <h4>Elena Silva</h4>
+                            <span>Product Manager, CloudSync</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <p class="quote-text">"Our corporate website now perfectly reflects our premium brand positioning.
+                        The loading speed and search engine rankings have improved massively."</p>
+                    <div class="client-info">
+                        <div class="client-img">J</div>
+                        <div class="client-details">
+                            <h4>James Harrison</h4>
+                            <span>Director, Global Partners</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Scripts -->
+    <!-- AOS Animation Library JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

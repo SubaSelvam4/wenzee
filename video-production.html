@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Production Services — Venture Imagination</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap"
+        rel="stylesheet">
+    <!-- AOS Library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+    <style>
+        /* Modern Breadcrumb Banner (matching Event Management style) */
+        .breadcrumb-banner {
+            background: linear-gradient(to right, #FFFFFF, #F1EDFF);
+            padding: 30px 0;
+            margin-top: 70px; /* Offset for navbar */
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            display: flex !important; /* Force flex display */
+            align-items: center;
+            height: auto !important; /* Override fixed height from style.css */
+        }
+
+        .breadcrumb-banner .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0;
+        }
+
+        .breadcrumb-nav {
+            font-size: 14px;
+            color: #333;
+        }
+
+        .breadcrumb-nav a {
+            text-decoration: none;
+            color: #333;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        .breadcrumb-nav a:hover {
+            color: #5B2EFF; /* Video production primary theme color or purple */
+        }
+
+        .breadcrumb-nav .separator {
+            margin: 0 8px;
+            color: #aaa;
+        }
+
+        .breadcrumb-title {
+            font-family: 'Bricolage Grotesque', sans-serif;
+            font-size: 26px;
+            color: #1A1A1A;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        @media (max-width: 600px) {
+            .breadcrumb-banner .container {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body class="theme-video">
+
+
+    <!-- ══════════════════════════════════
+    1. TOP BREADCRUMB BANNER
+    ══════════════════════════════════ -->
+    <div class="breadcrumb-banner">
+        <div class="container" data-aos="fade-down">
+            <div class="breadcrumb-nav">
+                <a href="index.html">Home</a>
+                <span class="separator"><i class="fa-solid fa-chevron-right" style="font-size: 10px;"></i></span>
+                <a href="index.html#services">Services</a>
+                <span class="separator"><i class="fa-solid fa-chevron-right" style="font-size: 10px;"></i></span>
+                <span style="font-weight: 600; color: #1A1A1A;">Video Production</span>
+            </div>
+            <h1 class="breadcrumb-title">Video Production</h1>
+        </div>
+    </div>
+
+    <!-- ══════════════════════════════════
+    2. CINEMATIC HERO SECTION
+    ══════════════════════════════════ -->
+    <section class="video-hero">
+        <div class="video-hero-bg">
+            <!-- Simulated Video Background using an image with an overlay -->
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&q=80&w=2000"
+                alt="Cinematic Production">
+            <div class="hero-video-overlay"></div>
+        </div>
+
+        <div class="container">
+            <div class="hero-content" data-aos="fade-up">
+                <div class="play-hint">
+                    <div class="play-icon-pulse">
+                        <i class="fa-solid fa-play"></i>
+                    </div>
+                    <span>Showreel 2024</span>
+                </div>
+                <h1>Professional Video <span>Production</span> Services</h1>
+                <p>We craft high-impact brand videos, commercials, promotional content, and corporate films that
+                    resonate with your audience and elevate your brand storytelling.</p>
+                <div class="hero-actions">
+                    <a href="#portfolio" class="btn-primary">View Our Work</a>
+                    <a href="index.html#contact" class="btn-secondary">Start Your Project</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+    3. ABOUT VIDEO PRODUCTION
+    ══════════════════════════════════ -->
+    <section class="video-about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text" data-aos="fade-right">
+                    <div class="sec-label">Our Philosophy</div>
+                    <h2>High Quality Videos That Tell Your <em>Brand Story</em></h2>
+                    <p>In a world saturated with content, storytelling is the bridge between a brand and its audience.
+                        Our production studio focuses on cinematic quality and strategic narratives to ensure your
+                        message isn't just seen, but felt.</p>
+                    <p>Whether it's a 15-second social ad or a deep-dive corporate documentary, we bring technical
+                        precision and creative vision to every frame.</p>
+                </div>
+                <div class="about-visual" data-aos="fade-left">
+                    <div class="video-thumb-large">
+                        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&q=80&w=1000"
+                            alt="Storytelling">
+                        <div class="play-overlay">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+    4. VIDEO PRODUCTION SERVICES
+    ══════════════════════════════════ -->
+    <section id="services" class="video-services">
+        <div class="container">
+            <div class="sec-head" data-aos="fade-up">
+                <div class="sec-label">What We Do</div>
+                <h2>Expert <em>Video</em> Services</h2>
+            </div>
+
+            <div class="services-grid-vid">
+                <div class="service-card-vid" data-aos="fade-up">
+                    <div class="card-icon"><i class="fa-solid fa-building"></i></div>
+                    <h3>Corporate Videos</h3>
+                    <p>Professional interviews, company profiles, and internal communication films.</p>
+                </div>
+                <div class="service-card-vid" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-icon"><i class="fa-solid fa-film"></i></div>
+                    <h3>Brand Story Videos</h3>
+                    <p>Narrative-driven films that capture the essence and mission of your brand.</p>
+                </div>
+                <div class="service-card-vid" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-icon"><i class="fa-solid fa-box"></i></div>
+                    <h3>Product Videos</h3>
+                    <p>High-end showcases and explainers that bring your products to life.</p>
+                </div>
+                <div class="service-card-vid" data-aos="fade-up">
+                    <div class="card-icon"><i class="fa-solid fa-bullhorn"></i></div>
+                    <h3>Promotional Ads</h3>
+                    <p>High-conversion commercial spots for TV, digital, and cinema platforms.</p>
+                </div>
+                <div class="service-card-vid" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-icon"><i class="fa-brands fa-instagram"></i></div>
+                    <h3>Social Media Videos</h3>
+                    <p>Fast-paced, engaging content optimized for Reels, TikTok, and YouTube.</p>
+                </div>
+                <div class="service-card-vid" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-icon"><i class="fa-solid fa-camera-retro"></i></div>
+                    <h3>Event Coverage</h3>
+                    <p>Cinematic highlight reels and full multicam recording of your important events.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+    5. VIDEO PORTFOLIO SHOWCASE
+    ══════════════════════════════════ -->
+    <section id="portfolio" class="video-portfolio">
+        <div class="container">
+            <div class="sec-head" data-aos="fade-up">
+                <div class="sec-label">Our Work</div>
+                <h2>Cinematic <em>Showcase</em></h2>
+            </div>
+
+            <div class="portfolio-grid-vid">
+                <div class="portfolio-item-vid" data-aos="zoom-in">
+                    <div class="vid-thumb">
+                        <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=800"
+                            alt="Restaurant Promo">
+                        <div class="play-overlay"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <div class="vid-info">
+                        <h4>Gourmet Nights</h4>
+                        <span>Restaurant Promo Video</span>
+                    </div>
+                </div>
+                <div class="portfolio-item-vid" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="vid-thumb">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&q=80&w=800"
+                            alt="Product Advertisement">
+                        <div class="play-overlay"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <div class="vid-info">
+                        <h4>Nexus Watch</h4>
+                        <span>Product Advertisement</span>
+                    </div>
+                </div>
+                <div class="portfolio-item-vid" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="vid-thumb">
+                        <img src="https://images.unsplash.com/photo-1493612276216-ee3925520721?auto=format&fit=crop&q=80&w=800"
+                            alt="Brand Commercial">
+                        <div class="play-overlay"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <div class="vid-info">
+                        <h4>Urban Journey</h4>
+                        <span>Brand Commercial</span>
+                    </div>
+                </div>
+                <div class="portfolio-item-vid" data-aos="zoom-in">
+                    <div class="vid-thumb">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&q=80&w=800"
+                            alt="Corporate Documentary">
+                        <div class="play-overlay"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <div class="vid-info">
+                        <h4>Legacy Builders</h4>
+                        <span>Corporate Documentary</span>
+                    </div>
+                </div>
+                <div class="portfolio-item-vid" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="vid-thumb">
+                        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&q=80&w=800"
+                            alt="Event Highlights">
+                        <div class="play-overlay"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <div class="vid-info">
+                        <h4>TechSummit 2024</h4>
+                        <span>Event Highlights</span>
+                    </div>
+                </div>
+                <div class="portfolio-item-vid" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="vid-thumb">
+                        <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&q=80&w=800"
+                            alt="Social Media Ad">
+                        <div class="play-overlay"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <div class="vid-info">
+                        <h4>Vibe Tribe</h4>
+                        <span>Social Media Ad Video</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+    6. VIDEO PRODUCTION PROCESS
+    ══════════════════════════════════ -->
+    <section class="production-process">
+        <div class="container">
+            <div class="sec-head" data-aos="fade-up">
+                <div class="sec-label">How We Work</div>
+                <h2>The <em>Workflow</em></h2>
+            </div>
+
+            <div class="process-steps-vid">
+                <div class="step-v-card" data-aos="fade-up">
+                    <div class="step-v-num">01</div>
+                    <div class="step-v-icon"><i class="fa-solid fa-pencil"></i></div>
+                    <h3>Concept Development</h3>
+                    <p>Defining the core message, audience, and creative direction from the start.</p>
+                </div>
+                <div class="step-v-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="step-v-num">02</div>
+                    <div class="step-v-icon"><i class="fa-solid fa-scroll"></i></div>
+                    <h3>Script Writing</h3>
+                    <p>Crafting narratives that inform, engage, and inspire action through words.</p>
+                </div>
+                <div class="step-v-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="step-v-num">03</div>
+                    <div class="step-v-icon"><i class="fa-solid fa-camera"></i></div>
+                    <h3>Video Shooting</h3>
+                    <p>High-end cinematic production with state-of-the-art visuals and sound.</p>
+                </div>
+                <div class="step-v-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="step-v-num">04</div>
+                    <div class="step-v-icon"><i class="fa-solid fa-scissors"></i></div>
+                    <h3>Editing & Post Production</h3>
+                    <p>Precision editing, color grading, sound design, and visual enhancements.</p>
+                </div>
+                <div class="step-v-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="step-v-num">05</div>
+                    <div class="step-v-icon"><i class="fa-solid fa-rocket"></i></div>
+                    <h3>Final Delivery</h3>
+                    <p>Exporting in optimized formats for all platforms and final project wrap-up.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+    7. EQUIPMENT & TECHNOLOGY
+    ══════════════════════════════════ -->
+    <section class="equipment-section">
+        <div class="container">
+            <div class="sec-head" data-aos="fade-up">
+                <div class="sec-label">Our Arsenal</div>
+                <h2>Pro <em>Equipment</em></h2>
+            </div>
+
+            <div class="equipment-grid">
+                <div class="eq-item" data-aos="fade-up">
+                    <div class="eq-icon"><i class="fa-solid fa-video"></i></div>
+                    <h4>4K/8K Cameras</h4>
+                    <p>Cinema-grade RED and ARRI sensors for stunning detail.</p>
+                </div>
+                <div class="eq-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="eq-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                    <h4>Pro Lighting</h4>
+                    <p>Advanced LED and studio lighting systems for every mood.</p>
+                </div>
+                <div class="eq-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="eq-icon"><i class="fa-solid fa-plane"></i></div>
+                    <h4>Drone Videography</h4>
+                    <p>Stable, high-resolution aerial cinematography.</p>
+                </div>
+                <div class="eq-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="eq-icon"><i class="fa-solid fa-microphone"></i></div>
+                    <h4>Studio Setup</h4>
+                    <p>Professional soundstages and acoustic treatment.</p>
+                </div>
+                <div class="eq-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="eq-icon"><i class="fa-solid fa-desktop"></i></div>
+                    <h4>Advanced Editing</h4>
+                    <p>High-performance suites for seamless post-production.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+    8. CALL TO ACTION SECTION
+    ══════════════════════════════════ -->
+    <section class="video-cta">
+        <div class="container">
+            <div class="cta-content" data-aos="zoom-out">
+                <h2>Ready to Create Stunning Videos for Your Brand?</h2>
+                <p>Let's collaborate to tell your story through cinematic visuals that drive results and leave a lasting
+                    impression.</p>
+                <a href="index.html#contact" class="btn-primary">Start Your Project</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+    9. CLIENT TESTIMONIALS
+    ══════════════════════════════════ -->
+    <section class="video-testimonials">
+        <div class="container">
+            <div class="sec-head" data-aos="fade-up">
+                <div class="sec-label">Success Stories</div>
+                <h2>What <em>Clients</em> Say</h2>
+            </div>
+
+            <div class="testimonials-grid-vid">
+                <div class="testi-card-vid" data-aos="fade-up">
+                    <div class="stars">★★★★★</div>
+                    <p>"The team delivered a brand film that perfectly captured our vision. The production quality was
+                        beyond what we expected."</p>
+                    <div class="client-meta">
+                        <b>Sarah Jenkins</b>
+                        <span>Marketing Director, TechFlow</span>
+                    </div>
+                </div>
+                <div class="testi-card-vid" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stars">★★★★★</div>
+                    <p>"One of the best video agencies we've worked with. Their creativity in scriptwriting made the
+                        product ad truly shine."</p>
+                    <div class="client-meta">
+                        <b>Michael Ross</b>
+                        <span>Founder, Urban Essentials</span>
+                    </div>
+                </div>
+                <div class="testi-card-vid" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stars">★★★★★</div>
+                    <p>"Their event highlights were stunning. They managed to capture the energy of our 3-day conference
+                        perfectly."</p>
+                    <div class="client-meta">
+                        <b>Elena Rodriguez</b>
+                        <span>Event Lead, Ignite Summit</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
